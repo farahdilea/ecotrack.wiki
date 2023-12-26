@@ -1,1 +1,1 @@
-_**Welcome to the ecotrack wiki!**_
+_**Welcome to the ecotrack wiki**_
