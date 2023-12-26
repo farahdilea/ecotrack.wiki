@@ -1,2 +1,2 @@
-                                                           ***Welcome to the ecotrack wiki***
+                                                        **#   Welcome to the ecotrack wiki**
 
