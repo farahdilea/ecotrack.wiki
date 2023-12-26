@@ -1,1 +1,2 @@
-**Welcome to the ecotrack wiki**
+# **EcoTrack**
+## Environmental Monitoring and Reporting Platform
