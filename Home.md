@@ -55,7 +55,7 @@ user_id: ID of the user to check alerts for.
 **Educational Resources**
 
 ----------------------------------------------------------------------------
-** Chat System API:**
+ **Chat System API:**
 
 It provides endpoints to manage user interactions, allowing users to:
 
@@ -63,7 +63,7 @@ It provides endpoints to manage user interactions, allowing users to:
 >Initiate chats by sending messages between users.
 
 ----------------------------------------------------------------------------
-** Reports APIs:**
+**Reports APIs:**
 
  allow users to manage reports, including functionalities to:
 
