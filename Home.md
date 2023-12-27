@@ -80,6 +80,7 @@ It provides endpoints to manage user interactions, allowing users to:
 >Increment a user's score by 1 each time data is added.
 ----------------------------------------------------------------------------
 **Open Data Access**
+
  Provide  external APIs for researchers, scientists, and organizations to access 
  environmental data for a specific place that user can choose it from the map .
 >Here examples of output from external API we use it : [External API's screenshots](https://docs.google.com/document/d/11kpFdPEzig3g0w7PQUM1hCOgccKea0i0b7y8wYXUnng/edit?usp=sharing)
