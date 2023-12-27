@@ -11,7 +11,7 @@ collect by add posts..etc (farah)
 
 
 ----------------------------------------------------------------------------
-**Alerts**
+**Threshold Configurations and Alerts**
 
 ----------------------------------------------------------------------------
 **Educational Resources**
