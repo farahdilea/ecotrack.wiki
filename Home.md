@@ -78,3 +78,7 @@ It provides endpoints to manage user interactions, allowing users to:
  manages user scores based on their activities, providing functionalities to:
 
 >Increment a user's score by 1 each time data is added.
+----------------------------------------------------------------------------
+**Open Data Access**
+
+
