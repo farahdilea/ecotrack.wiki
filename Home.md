@@ -54,6 +54,10 @@ user_id: ID of the user to check alerts for.
 ----------------------------------------------------------------------------
 **Educational Resources**
 
+The API provides many educational resources that make the user aware of the events.
+> user can get the resources based on the topic he wants, then will shown multiple resources and links related to this topic.
+>only researchers and scientists allowed to add resources, to ensure the accuracy of the information, they push the resource link , topic  and a simple descreption about it.
+
 ----------------------------------------------------------------------------
  **Chat System API:**
 
