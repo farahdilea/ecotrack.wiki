@@ -1,7 +1,7 @@
 [OverView](https://github.com/farahdilea/ecotrack/wiki/Overview#environmental-monitoring-and-reporting-platform)
 ----------------------------------------------------------------------------
 
-**User Registration & Login**
+*  **User Registration & Login**
 
 Individuals have the option to register accounts, customizing their EcoTrack interaction.
 Profile configurations encompass defining thresholds and interests to tailor notification preferences.
