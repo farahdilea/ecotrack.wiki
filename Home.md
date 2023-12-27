@@ -36,7 +36,8 @@ Request Params: user_id: ID of the user to add interest to.
 
 **Data Collection** 
 
-collect by add posts..etc (farah)
+> The data collection process can be through posts that  posted by registered users. The publications contain various information such as temperature, humidity, wind speed, water quality , and related to the date of post, also Mentioning the source of this information and the intended strategic location.
+> After adding the post, the user can certainly update or delete it. 
 
 
 ----------------------------------------------------------------------------
