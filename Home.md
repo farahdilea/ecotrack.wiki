@@ -34,14 +34,14 @@ Request Params: user_id: ID of the user to add interest to.
 
 ----------------------------------------------------------------------------
 
-**Data Collection** 
+* **Data Collection** 
 
 > The data collection process can be through posts that  posted by registered users. The publications contain various information such as temperature, humidity, wind speed, water quality , and related to the date of post, also Mentioning the source of this information and the intended strategic location.
 > After adding the post, the user can certainly update or delete it. 
 
 
 ----------------------------------------------------------------------------
-**Threshold Configurations and Alerts**
+* **Threshold Configurations and Alerts**
 
 > Users have the ability to establish thresholds for various factories and areas of concern.
 
@@ -52,14 +52,14 @@ Description: Manually trigger environmental alerts check for a specific user.
 Request Payload:
 user_id: ID of the user to check alerts for.
 ----------------------------------------------------------------------------
-**Educational Resources**
+* **Educational Resources**
 
 The API provides many educational resources that make the user aware of the events.
 > user can get the resources based on the topic he wants, then will shown multiple resources and links related to this topic.
 >only researchers and scientists allowed to add resources, to ensure the accuracy of the information, they push the resource link , topic  and a simple descreption about it.
 
 ----------------------------------------------------------------------------
- **Chat System API:**
+*  **Chat System API:**
 
 It provides endpoints to manage user interactions, allowing users to:
 
@@ -67,7 +67,7 @@ It provides endpoints to manage user interactions, allowing users to:
 >Initiate chats by sending messages between users.
 
 ----------------------------------------------------------------------------
-**Reports APIs:**
+* **Reports APIs:**
 
  allow users to manage reports, including functionalities to:
 
@@ -77,13 +77,14 @@ It provides endpoints to manage user interactions, allowing users to:
 >Edit existing reports with updated information
 
 ----------------------------------------------------------------------------
-**The Scoring System:**
+* **The Scoring System:**
 
  manages user scores based on their activities, providing functionalities to:
 
 >Increment a user's score by 1 each time data is added.
+
 ----------------------------------------------------------------------------
-**Open Data Access**
+* **Open Data Access**
 
  Provide  external APIs for researchers, scientists, and organizations to access 
  environmental data for a specific place that user can choose it from the map .
