@@ -55,7 +55,9 @@ user_id: ID of the user to check alerts for.
 * **Educational Resources**
 
 The API provides many educational resources that make the user aware of the events.
+
 > user can get the resources based on the topic he wants, then will shown multiple resources and links related to this topic.
+
 >only researchers and scientists allowed to add resources, to ensure the accuracy of the information, they push the resource link , topic  and a simple descreption about it.
 
 ----------------------------------------------------------------------------
@@ -88,5 +90,6 @@ It provides endpoints to manage user interactions, allowing users to:
 
  Provide  external APIs for researchers, scientists, and organizations to access 
  environmental data for a specific place that user can choose it from the map .
+
 >Here examples of output from external API we use it : [External API's screenshots](https://docs.google.com/document/d/11kpFdPEzig3g0w7PQUM1hCOgccKea0i0b7y8wYXUnng/edit?usp=sharing)
 
