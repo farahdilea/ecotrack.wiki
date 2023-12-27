@@ -1,1 +1,1 @@
-**[API Postman Link]**(https://documenter.getpostman.com/view/31253768/2s9YkuXxqA)
+[API Postman Link](https://documenter.getpostman.com/view/31253768/2s9YkuXxqA)
