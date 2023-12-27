@@ -1,1 +1,0 @@
-Data is collected from post..
