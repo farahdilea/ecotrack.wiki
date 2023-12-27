@@ -1,20 +1,21 @@
 [OverView](https://github.com/farahdilea/ecotrack/wiki/Overview#environmental-monitoring-and-reporting-platform)
 ----------------------------------------------------------------------------
-**Sign up , Sign Up**
+**sign Up**
 
 
 ----------------------------------------------------------------------------
 
-  **Data Collection** 
+**Data Collection** 
 
 collect by add posts..etc (farah)
-***
+
 
 ----------------------------------------------------------------------------
-** Alerts**
+**Alerts**
 
 ----------------------------------------------------------------------------
-** Educational Resources**
+**Educational Resources**
 
 ----------------------------------------------------------------------------
+
 
