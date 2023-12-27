@@ -1,6 +1,35 @@
 [OverView](https://github.com/farahdilea/ecotrack/wiki/Overview#environmental-monitoring-and-reporting-platform)
 ----------------------------------------------------------------------------
 **sign Up**
+User Registration & Login
+
+Individuals have the option to register accounts, customizing their EcoTrack interaction.
+Profile configurations encompass defining thresholds and interests to tailor notification preferences.
+
+Using :
+
+1- POST /login API 
+Description: User login.
+Request Payload: email: User email & password: User password.
+
+2- POST /add API
+Description: Add a new user.
+Request Payload:name: User name, email: User email, password: User password, location: User location and type: User type.
+
+3- PUT /update/:user_id
+Description: Update user information.
+Request Params:
+user_id: ID of the user to update.
+Request Payload:
+name: New name.
+email: New email.
+password: New password.
+location: New location.
+
+4- POST /addInterest/:user_id API
+Description: Add interest for a specific user.
+Request Params: user_id: ID of the user to add interest to.
+
 
 
 ----------------------------------------------------------------------------
@@ -12,7 +41,15 @@ collect by add posts..etc (farah)
 
 ----------------------------------------------------------------------------
 **Threshold Configurations and Alerts**
+ Threshold Configurations and Alerts
 
+-Users have the ability to establish thresholds for various factories and areas of concern.
+-Notifications are activated in accordance with user-defined thresholds and interests.
+
+Using POST /manualAlerts API.
+Description: Manually trigger environmental alerts check for a specific user.
+Request Payload:
+user_id: ID of the user to check alerts for.
 ----------------------------------------------------------------------------
 **Educational Resources**
 
