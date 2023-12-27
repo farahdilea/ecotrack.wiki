@@ -54,5 +54,23 @@ user_id: ID of the user to check alerts for.
 **Educational Resources**
 
 ----------------------------------------------------------------------------
+ Chat System API:
+It provides endpoints to manage user interactions, allowing users to:
 
+>Retrieve users sharing specific locations or interests.
+>Initiate chats by sending messages between users.
 
+----------------------------------------------------------------------------
+ Reports APIs:
+ allow users to manage reports, including functionalities to:
+
+>Retrieve all existing reports.
+>Add new reports by specifying user ID, problem name, and description.
+>Delete reports by providing the report ID.
+>Edit existing reports with updated information
+
+----------------------------------------------------------------------------
+The Scoring System:
+ manages user scores based on their activities, providing functionalities to:
+
+>Increment a user's score by 1 each time data is added.
